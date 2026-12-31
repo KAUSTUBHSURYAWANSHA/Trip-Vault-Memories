@@ -1,0 +1,2329 @@
+{
+  "trips": [
+    {
+      "id": "ujjain-2026",
+      "serialNo": 1,
+      "slug": "ujjain-diaries",
+      "title": "Ujjain & Indore Diaries",
+      "location": "Ujjain & Indore",
+      "state": "Madhya Pradesh",
+      "country": "India",
+      "region": "Central India",
+      "latitude": 23.1765,
+      "longitude": 75.7885,
+      "mapLabel": "Ujjain",
+      "routeOrder": 1,
+      "featured": true,
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-22",
+      "duration": "2 Days",
+      "highlightImage": "/albums/ujjain-indore/0001.png",
+      "coverImage": "/albums/ujjain-indore/0001.png",
+      "description": "A journey through Ujjain and Indore, collecting temple visits, city walks, food and memories in one shared album.",
+      "category": "Spiritual & City",
+      "tags": [
+        "Mahakal",
+        "Temple",
+        "Spiritual"
+      ],
+      "companions": [
+        "Pandurang",
+        "Rahul",
+        "Friends"
+      ],
+      "distance": "55 km",
+      "rating": 5,
+      "isFavorite": true,
+      "highlights": [],
+      "gallery": [
+        {
+          "id": "ujjain-indore-1",
+          "image": "/albums/ujjain-indore/0001.png",
+          "caption": "Ujjain & Indore · Photo 1",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-2",
+          "image": "/albums/ujjain-indore/0002.png",
+          "caption": "Ujjain & Indore · Photo 2",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-3",
+          "image": "/albums/ujjain-indore/0003.png",
+          "caption": "Ujjain & Indore · Photo 3",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-4",
+          "image": "/albums/ujjain-indore/0004.png",
+          "caption": "Ujjain & Indore · Photo 4",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-5",
+          "image": "/albums/ujjain-indore/0005.png",
+          "caption": "Ujjain & Indore · Photo 5",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-6",
+          "image": "/albums/ujjain-indore/0006.png",
+          "caption": "Ujjain & Indore · Photo 6",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-7",
+          "image": "/albums/ujjain-indore/0007.png",
+          "caption": "Ujjain & Indore · Photo 7",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-8",
+          "image": "/albums/ujjain-indore/0008.png",
+          "caption": "Ujjain & Indore · Photo 8",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-9",
+          "image": "/albums/ujjain-indore/0009.png",
+          "caption": "Ujjain & Indore · Photo 9",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-10",
+          "image": "/albums/ujjain-indore/0010.png",
+          "caption": "Ujjain & Indore · Photo 10",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-11",
+          "image": "/albums/ujjain-indore/0011.png",
+          "caption": "Ujjain & Indore · Photo 11",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-12",
+          "image": "/albums/ujjain-indore/0012.png",
+          "caption": "Ujjain & Indore · Photo 12",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-13",
+          "image": "/albums/ujjain-indore/0013.png",
+          "caption": "Ujjain & Indore · Photo 13",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-14",
+          "image": "/albums/ujjain-indore/0014.png",
+          "caption": "Ujjain & Indore · Photo 14",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-15",
+          "image": "/albums/ujjain-indore/0015.png",
+          "caption": "Ujjain & Indore · Photo 15",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-16",
+          "image": "/albums/ujjain-indore/0016.png",
+          "caption": "Ujjain & Indore · Photo 16",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-17",
+          "image": "/albums/ujjain-indore/0017.png",
+          "caption": "Ujjain & Indore · Photo 17",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-18",
+          "image": "/albums/ujjain-indore/0018.png",
+          "caption": "Ujjain & Indore · Photo 18",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-19",
+          "image": "/albums/ujjain-indore/0019.png",
+          "caption": "Ujjain & Indore · Photo 19",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-20",
+          "image": "/albums/ujjain-indore/0020.png",
+          "caption": "Ujjain & Indore · Photo 20",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-21",
+          "image": "/albums/ujjain-indore/0021.png",
+          "caption": "Ujjain & Indore · Photo 21",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-22",
+          "image": "/albums/ujjain-indore/0022.png",
+          "caption": "Ujjain & Indore · Photo 22",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-23",
+          "image": "/albums/ujjain-indore/0023.png",
+          "caption": "Ujjain & Indore · Photo 23",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-24",
+          "image": "/albums/ujjain-indore/0024.png",
+          "caption": "Ujjain & Indore · Photo 24",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-25",
+          "image": "/albums/ujjain-indore/0025.png",
+          "caption": "Ujjain & Indore · Photo 25",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-26",
+          "image": "/albums/ujjain-indore/0026.png",
+          "caption": "Ujjain & Indore · Photo 26",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-27",
+          "image": "/albums/ujjain-indore/0027.png",
+          "caption": "Ujjain & Indore · Photo 27",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-28",
+          "image": "/albums/ujjain-indore/0028.png",
+          "caption": "Ujjain & Indore · Photo 28",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-29",
+          "image": "/albums/ujjain-indore/0029.png",
+          "caption": "Ujjain & Indore · Photo 29",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-30",
+          "image": "/albums/ujjain-indore/0030.png",
+          "caption": "Ujjain & Indore · Photo 30",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-31",
+          "image": "/albums/ujjain-indore/0031.png",
+          "caption": "Ujjain & Indore · Photo 31",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-32",
+          "image": "/albums/ujjain-indore/0032.png",
+          "caption": "Ujjain & Indore · Photo 32",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-33",
+          "image": "/albums/ujjain-indore/0033.png",
+          "caption": "Ujjain & Indore · Photo 33",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-34",
+          "image": "/albums/ujjain-indore/0034.png",
+          "caption": "Ujjain & Indore · Photo 34",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-35",
+          "image": "/albums/ujjain-indore/0035.png",
+          "caption": "Ujjain & Indore · Photo 35",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-36",
+          "image": "/albums/ujjain-indore/0036.png",
+          "caption": "Ujjain & Indore · Photo 36",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-37",
+          "image": "/albums/ujjain-indore/0037.png",
+          "caption": "Ujjain & Indore · Photo 37",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-38",
+          "image": "/albums/ujjain-indore/0038.png",
+          "caption": "Ujjain & Indore · Photo 38",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-39",
+          "image": "/albums/ujjain-indore/0039.png",
+          "caption": "Ujjain & Indore · Photo 39",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-40",
+          "image": "/albums/ujjain-indore/0040.png",
+          "caption": "Ujjain & Indore · Photo 40",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-41",
+          "image": "/albums/ujjain-indore/0041.png",
+          "caption": "Ujjain & Indore · Photo 41",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-42",
+          "image": "/albums/ujjain-indore/0042.png",
+          "caption": "Ujjain & Indore · Photo 42",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-43",
+          "image": "/albums/ujjain-indore/0043.png",
+          "caption": "Ujjain & Indore · Photo 43",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-44",
+          "image": "/albums/ujjain-indore/0044.png",
+          "caption": "Ujjain & Indore · Photo 44",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-45",
+          "image": "/albums/ujjain-indore/0045.png",
+          "caption": "Ujjain & Indore · Photo 45",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-46",
+          "image": "/albums/ujjain-indore/0046.png",
+          "caption": "Ujjain & Indore · Photo 46",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-47",
+          "image": "/albums/ujjain-indore/0047.png",
+          "caption": "Ujjain & Indore · Photo 47",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-48",
+          "image": "/albums/ujjain-indore/0048.png",
+          "caption": "Ujjain & Indore · Photo 48",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-49",
+          "image": "/albums/ujjain-indore/0049.png",
+          "caption": "Ujjain & Indore · Photo 49",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-50",
+          "image": "/albums/ujjain-indore/0050.png",
+          "caption": "Ujjain & Indore · Photo 50",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-51",
+          "image": "/albums/ujjain-indore/0051.png",
+          "caption": "Ujjain & Indore · Photo 51",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-52",
+          "image": "/albums/ujjain-indore/0052.png",
+          "caption": "Ujjain & Indore · Photo 52",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-53",
+          "image": "/albums/ujjain-indore/0053.png",
+          "caption": "Ujjain & Indore · Photo 53",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-54",
+          "image": "/albums/ujjain-indore/0054.png",
+          "caption": "Ujjain & Indore · Photo 54",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-55",
+          "image": "/albums/ujjain-indore/0055.png",
+          "caption": "Ujjain & Indore · Photo 55",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-56",
+          "image": "/albums/ujjain-indore/0056.png",
+          "caption": "Ujjain & Indore · Photo 56",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-57",
+          "image": "/albums/ujjain-indore/0057.png",
+          "caption": "Ujjain & Indore · Photo 57",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-58",
+          "image": "/albums/ujjain-indore/0058.png",
+          "caption": "Ujjain & Indore · Photo 58",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-59",
+          "image": "/albums/ujjain-indore/0059.png",
+          "caption": "Ujjain & Indore · Photo 59",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "ujjain-indore-60",
+          "image": "/albums/ujjain-indore/0060.png",
+          "caption": "Ujjain & Indore · Photo 60",
+          "location": "Ujjain & Indore"
+        },
+        {
+          "id": "2026_06_01_20_08_34_IMG_3714",
+          "image": "/albums/ujjain-indore/new-media/2026_06_01_20_08_34_IMG_3714.mp4",
+          "caption": "2026_06_01_20_08_34_IMG_3714",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_13_38_35_IMG_4070",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_38_35_IMG_4070.jpg",
+          "caption": "2026_06_02_13_38_35_IMG_4070",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_38_37_IMG_4071",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_38_37_IMG_4071.jpg",
+          "caption": "2026_06_02_13_38_37_IMG_4071",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_38_41_IMG_4072",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_38_41_IMG_4072.jpg",
+          "caption": "2026_06_02_13_38_41_IMG_4072",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_38_41_IMG_4073",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_38_41_IMG_4073.jpg",
+          "caption": "2026_06_02_13_38_41_IMG_4073",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_38_49_IMG_4074",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_38_49_IMG_4074.jpg",
+          "caption": "2026_06_02_13_38_49_IMG_4074",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_39_13_IMG_4075",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_39_13_IMG_4075.jpg",
+          "caption": "2026_06_02_13_39_13_IMG_4075",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_39_32_IMG_4028",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_39_32_IMG_4028.mp4",
+          "caption": "2026_06_02_13_39_32_IMG_4028",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_13_50_14_IMG_4076",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_50_14_IMG_4076.jpg",
+          "caption": "2026_06_02_13_50_14_IMG_4076",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_50_46_IMG_4024",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_50_46_IMG_4024.mp4",
+          "caption": "2026_06_02_13_50_46_IMG_4024",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_13_50_53_IMG_4077",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_50_53_IMG_4077.jpg",
+          "caption": "2026_06_02_13_50_53_IMG_4077",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_50_53_IMG_4078",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_50_53_IMG_4078.jpg",
+          "caption": "2026_06_02_13_50_53_IMG_4078",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_50_54_IMG_4079",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_50_54_IMG_4079.jpg",
+          "caption": "2026_06_02_13_50_54_IMG_4079",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_50_57_IMG_4080",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_50_57_IMG_4080.jpg",
+          "caption": "2026_06_02_13_50_57_IMG_4080",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_50_57_IMG_4081",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_50_57_IMG_4081.jpg",
+          "caption": "2026_06_02_13_50_57_IMG_4081",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_59_09_IMG_4082",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_59_09_IMG_4082.jpg",
+          "caption": "2026_06_02_13_59_09_IMG_4082",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_59_19_IMG_4034",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_59_19_IMG_4034.mp4",
+          "caption": "2026_06_02_13_59_19_IMG_4034",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_13_59_29_IMG_4083",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_59_29_IMG_4083.jpg",
+          "caption": "2026_06_02_13_59_29_IMG_4083",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_59_31_IMG_4084",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_59_31_IMG_4084.jpg",
+          "caption": "2026_06_02_13_59_31_IMG_4084",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_13_59_35_IMG_4029",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_13_59_35_IMG_4029.mp4",
+          "caption": "2026_06_02_13_59_35_IMG_4029",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_14_07_51_IMG_4030",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_07_51_IMG_4030.mp4",
+          "caption": "2026_06_02_14_07_51_IMG_4030",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_14_08_00_IMG_4009",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_08_00_IMG_4009.mp4",
+          "caption": "2026_06_02_14_08_00_IMG_4009",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_14_08_05_IMG_4010",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_08_05_IMG_4010.mp4",
+          "caption": "2026_06_02_14_08_05_IMG_4010",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_14_08_19_IMG_4011",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_08_19_IMG_4011.mp4",
+          "caption": "2026_06_02_14_08_19_IMG_4011",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_14_08_35_IMG_4012",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_08_35_IMG_4012.mp4",
+          "caption": "2026_06_02_14_08_35_IMG_4012",
+          "location": "Ujjain & Indore",
+          "video": true
+        },
+        {
+          "id": "2026_06_02_14_08_47_IMG_4085",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_08_47_IMG_4085.jpg",
+          "caption": "2026_06_02_14_08_47_IMG_4085",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_12_38_IMG_4086",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_12_38_IMG_4086.jpg",
+          "caption": "2026_06_02_14_12_38_IMG_4086",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_12_40_IMG_4087",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_12_40_IMG_4087.jpg",
+          "caption": "2026_06_02_14_12_40_IMG_4087",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_12_40_IMG_4088",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_12_40_IMG_4088.jpg",
+          "caption": "2026_06_02_14_12_40_IMG_4088",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_29_17_IMG_4093",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_29_17_IMG_4093.jpg",
+          "caption": "2026_06_02_14_29_17_IMG_4093",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_29_56_IMG_4104",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_29_56_IMG_4104.jpg",
+          "caption": "2026_06_02_14_29_56_IMG_4104",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_32_29_IMG_4106",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_32_29_IMG_4106.jpg",
+          "caption": "2026_06_02_14_32_29_IMG_4106",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_32_48_IMG_4109",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_32_48_IMG_4109.jpg",
+          "caption": "2026_06_02_14_32_48_IMG_4109",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_33_02_IMG_4113",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_33_02_IMG_4113.jpg",
+          "caption": "2026_06_02_14_33_02_IMG_4113",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_33_23_IMG_4114",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_33_23_IMG_4114.jpg",
+          "caption": "2026_06_02_14_33_23_IMG_4114",
+          "location": "Ujjain & Indore",
+          "video": false
+        },
+        {
+          "id": "2026_06_02_14_34_40_IMG_3994",
+          "image": "/albums/ujjain-indore/new-media/2026_06_02_14_34_40_IMG_3994.jpg",
+          "caption": "2026_06_02_14_34_40_IMG_3994",
+          "location": "Ujjain & Indore",
+          "video": false
+        }
+      ],
+      "videos": [
+        "/albums/ujjain-indore/new-media/2026_06_01_20_08_34_IMG_3714.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_13_39_32_IMG_4028.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_13_50_46_IMG_4024.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_13_59_19_IMG_4034.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_13_59_35_IMG_4029.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_14_07_51_IMG_4030.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_14_08_00_IMG_4009.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_14_08_05_IMG_4010.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_14_08_19_IMG_4011.mp4",
+        "/albums/ujjain-indore/new-media/2026_06_02_14_08_35_IMG_4012.mp4"
+      ],
+      "memories": [
+        {
+          "title": "A spiritual beginning",
+          "description": "Starting the journey with blessings at the holy city of Ujjain."
+        },
+        {
+          "title": "Food and friends",
+          "description": "Exploring Indore and enjoying its famous street food."
+        }
+      ]
+    },
+    {
+      "id": "omkareshwar-2026",
+      "serialNo": 2,
+      "slug": "omkareshwar-journey",
+      "title": "Omkareshwar Journey",
+      "location": "Omkareshwar",
+      "state": "Madhya Pradesh",
+      "country": "India",
+      "region": "Central India",
+      "latitude": 22.2425,
+      "longitude": 76.1511,
+      "mapLabel": "Omkareshwar",
+      "routeOrder": 3,
+      "featured": false,
+      "startDate": "2026-12-22",
+      "endDate": "2026-12-23",
+      "duration": "2 Days",
+      "highlightImage": "/albums/omkareshwar/new-media/IMG_2815.jpg",
+      "coverImage": "/albums/omkareshwar/new-media/IMG_2815.jpg",
+      "description": "A peaceful journey to Omkareshwar, one of the sacred Jyotirlingas, surrounded by the beautiful Narmada River and scenic landscapes.",
+      "category": "Spiritual",
+      "tags": [
+        "Jyotirlinga",
+        "Narmada",
+        "Temple",
+        "Nature"
+      ],
+      "companions": [
+        "Pandurang",
+        "Rahul",
+        "Friends"
+      ],
+      "distance": "80 km",
+      "rating": 5,
+      "isFavorite": true,
+      "highlights": [],
+      "gallery": [
+        {
+          "id": "omkareshwar-IMG_2815",
+          "image": "/albums/omkareshwar/new-media/IMG_2815.jpg",
+          "caption": "Omkareshwar · IMG_2815",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2827",
+          "image": "/albums/omkareshwar/new-media/IMG_2827.jpg",
+          "caption": "Omkareshwar · IMG_2827",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2836",
+          "image": "/albums/omkareshwar/new-media/IMG_2836.jpg",
+          "caption": "Omkareshwar · IMG_2836",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2678",
+          "image": "/albums/omkareshwar/new-media/IMG_2678.mp4",
+          "caption": "Omkareshwar · IMG_2678",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2680",
+          "image": "/albums/omkareshwar/new-media/IMG_2680.jpg",
+          "caption": "Omkareshwar · IMG_2680",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2681",
+          "image": "/albums/omkareshwar/new-media/IMG_2681.jpg",
+          "caption": "Omkareshwar · IMG_2681",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2683",
+          "image": "/albums/omkareshwar/new-media/IMG_2683.mp4",
+          "caption": "Omkareshwar · IMG_2683",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2684",
+          "image": "/albums/omkareshwar/new-media/IMG_2684.mp4",
+          "caption": "Omkareshwar · IMG_2684",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2686",
+          "image": "/albums/omkareshwar/new-media/IMG_2686.mp4",
+          "caption": "Omkareshwar · IMG_2686",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2688",
+          "image": "/albums/omkareshwar/new-media/IMG_2688.jpg",
+          "caption": "Omkareshwar · IMG_2688",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2689",
+          "image": "/albums/omkareshwar/new-media/IMG_2689.mp4",
+          "caption": "Omkareshwar · IMG_2689",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2690",
+          "image": "/albums/omkareshwar/new-media/IMG_2690.mp4",
+          "caption": "Omkareshwar · IMG_2690",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2692",
+          "image": "/albums/omkareshwar/new-media/IMG_2692.jpg",
+          "caption": "Omkareshwar · IMG_2692",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2693",
+          "image": "/albums/omkareshwar/new-media/IMG_2693.jpg",
+          "caption": "Omkareshwar · IMG_2693",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2694",
+          "image": "/albums/omkareshwar/new-media/IMG_2694.jpg",
+          "caption": "Omkareshwar · IMG_2694",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2696",
+          "image": "/albums/omkareshwar/new-media/IMG_2696.mp4",
+          "caption": "Omkareshwar · IMG_2696",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2701",
+          "image": "/albums/omkareshwar/new-media/IMG_2701.mp4",
+          "caption": "Omkareshwar · IMG_2701",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2703",
+          "image": "/albums/omkareshwar/new-media/IMG_2703.mp4",
+          "caption": "Omkareshwar · IMG_2703",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2704",
+          "image": "/albums/omkareshwar/new-media/IMG_2704.mp4",
+          "caption": "Omkareshwar · IMG_2704",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2712",
+          "image": "/albums/omkareshwar/new-media/IMG_2712.mp4",
+          "caption": "Omkareshwar · IMG_2712",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2713",
+          "image": "/albums/omkareshwar/new-media/IMG_2713.mp4",
+          "caption": "Omkareshwar · IMG_2713",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2714",
+          "image": "/albums/omkareshwar/new-media/IMG_2714.mp4",
+          "caption": "Omkareshwar · IMG_2714",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2715",
+          "image": "/albums/omkareshwar/new-media/IMG_2715.mp4",
+          "caption": "Omkareshwar · IMG_2715",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2728",
+          "image": "/albums/omkareshwar/new-media/IMG_2728.mp4",
+          "caption": "Omkareshwar · IMG_2728",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2729",
+          "image": "/albums/omkareshwar/new-media/IMG_2729.mp4",
+          "caption": "Omkareshwar · IMG_2729",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2732",
+          "image": "/albums/omkareshwar/new-media/IMG_2732.mp4",
+          "caption": "Omkareshwar · IMG_2732",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2735",
+          "image": "/albums/omkareshwar/new-media/IMG_2735.jpg",
+          "caption": "Omkareshwar · IMG_2735",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2736",
+          "image": "/albums/omkareshwar/new-media/IMG_2736.jpg",
+          "caption": "Omkareshwar · IMG_2736",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2738",
+          "image": "/albums/omkareshwar/new-media/IMG_2738.mp4",
+          "caption": "Omkareshwar · IMG_2738",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2742",
+          "image": "/albums/omkareshwar/new-media/IMG_2742.jpg",
+          "caption": "Omkareshwar · IMG_2742",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2744",
+          "image": "/albums/omkareshwar/new-media/IMG_2744.jpg",
+          "caption": "Omkareshwar · IMG_2744",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2746",
+          "image": "/albums/omkareshwar/new-media/IMG_2746.jpg",
+          "caption": "Omkareshwar · IMG_2746",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2747",
+          "image": "/albums/omkareshwar/new-media/IMG_2747.jpg",
+          "caption": "Omkareshwar · IMG_2747",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2748",
+          "image": "/albums/omkareshwar/new-media/IMG_2748.mp4",
+          "caption": "Omkareshwar · IMG_2748",
+          "location": "Omkareshwar",
+          "video": true
+        },
+        {
+          "id": "omkareshwar-IMG_2764",
+          "image": "/albums/omkareshwar/new-media/IMG_2764.jpg",
+          "caption": "Omkareshwar · IMG_2764",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2772",
+          "image": "/albums/omkareshwar/new-media/IMG_2772.jpg",
+          "caption": "Omkareshwar · IMG_2772",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2782",
+          "image": "/albums/omkareshwar/new-media/IMG_2782.jpg",
+          "caption": "Omkareshwar · IMG_2782",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2791",
+          "image": "/albums/omkareshwar/new-media/IMG_2791.jpg",
+          "caption": "Omkareshwar · IMG_2791",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2792",
+          "image": "/albums/omkareshwar/new-media/IMG_2792.jpg",
+          "caption": "Omkareshwar · IMG_2792",
+          "location": "Omkareshwar",
+          "video": false
+        },
+        {
+          "id": "omkareshwar-IMG_2814",
+          "image": "/albums/omkareshwar/new-media/IMG_2814.jpg",
+          "caption": "Omkareshwar · IMG_2814",
+          "location": "Omkareshwar",
+          "video": false
+        }
+      ],
+      "videos": [
+        "/albums/omkareshwar/new-media/IMG_2678.mp4",
+        "/albums/omkareshwar/new-media/IMG_2683.mp4",
+        "/albums/omkareshwar/new-media/IMG_2684.mp4",
+        "/albums/omkareshwar/new-media/IMG_2686.mp4",
+        "/albums/omkareshwar/new-media/IMG_2689.mp4",
+        "/albums/omkareshwar/new-media/IMG_2690.mp4",
+        "/albums/omkareshwar/new-media/IMG_2696.mp4",
+        "/albums/omkareshwar/new-media/IMG_2701.mp4",
+        "/albums/omkareshwar/new-media/IMG_2703.mp4",
+        "/albums/omkareshwar/new-media/IMG_2704.mp4",
+        "/albums/omkareshwar/new-media/IMG_2712.mp4",
+        "/albums/omkareshwar/new-media/IMG_2713.mp4",
+        "/albums/omkareshwar/new-media/IMG_2714.mp4",
+        "/albums/omkareshwar/new-media/IMG_2715.mp4",
+        "/albums/omkareshwar/new-media/IMG_2728.mp4",
+        "/albums/omkareshwar/new-media/IMG_2729.mp4",
+        "/albums/omkareshwar/new-media/IMG_2732.mp4",
+        "/albums/omkareshwar/new-media/IMG_2738.mp4",
+        "/albums/omkareshwar/new-media/IMG_2748.mp4"
+      ],
+      "memories": [
+        {
+          "title": "Along the Narmada",
+          "description": "Enjoying the peaceful surroundings of the Narmada River."
+        }
+      ]
+    },
+    {
+      "id": "lavasa-2026",
+      "serialNo": 3,
+      "slug": "lavasa-diaries",
+      "title": "Lavasa Diaries",
+      "location": "Lavasa",
+      "state": "Maharashtra",
+      "country": "India",
+      "region": "Western India",
+      "latitude": 18.4077,
+      "longitude": 73.5066,
+      "mapLabel": "Lavasa",
+      "routeOrder": 4,
+      "featured": false,
+      "startDate": "2026-12-XX",
+      "endDate": "2026-12-XX",
+      "duration": "1 Day",
+      "highlightImage": "/albums/lavasa/new-media/IMG_0979_(2).jpg",
+      "coverImage": "/albums/lavasa/new-media/IMG_0979_(2).jpg",
+      "description": "A refreshing getaway to Lavasa, surrounded by beautiful hills, scenic lake views, winding roads and peaceful landscapes. A memorable escape filled with nature and beautiful moments.",
+      "category": "Nature",
+      "tags": [
+        "Lavasa",
+        "Lake",
+        "Mountains",
+        "Nature",
+        "Road Trip"
+      ],
+      "companions": [
+        "Pandurang",
+        "Rahul",
+        "Friends"
+      ],
+      "distance": "Add distance",
+      "rating": 5,
+      "isFavorite": true,
+      "highlights": [],
+      "gallery": [
+        {
+          "id": "lavasa-IMG_0466",
+          "image": "/albums/lavasa/new-media/IMG_0466.jpg",
+          "caption": "Lavasa · IMG_0466",
+          "location": "Lavasa",
+          "video": false
+        },
+        {
+          "id": "lavasa-IMG_0630",
+          "image": "/albums/lavasa/new-media/IMG_0630.jpg",
+          "caption": "Lavasa · IMG_0630",
+          "location": "Lavasa",
+          "video": false
+        },
+        {
+          "id": "lavasa-IMG_0674",
+          "image": "/albums/lavasa/new-media/IMG_0674.mp4",
+          "caption": "Lavasa · IMG_0674",
+          "location": "Lavasa",
+          "video": true
+        },
+        {
+          "id": "lavasa-IMG_0679",
+          "image": "/albums/lavasa/new-media/IMG_0679.mp4",
+          "caption": "Lavasa · IMG_0679",
+          "location": "Lavasa",
+          "video": true
+        },
+        {
+          "id": "lavasa-IMG_0768",
+          "image": "/albums/lavasa/new-media/IMG_0768.jpg",
+          "caption": "Lavasa · IMG_0768",
+          "location": "Lavasa",
+          "video": false
+        },
+        {
+          "id": "lavasa-IMG_0979_(2)",
+          "image": "/albums/lavasa/new-media/IMG_0979_(2).jpg",
+          "caption": "Lavasa · IMG_0979_(2)",
+          "location": "Lavasa",
+          "video": false
+        },
+        {
+          "id": "lavasa-IMG_0996",
+          "image": "/albums/lavasa/new-media/IMG_0996.mp4",
+          "caption": "Lavasa · IMG_0996",
+          "location": "Lavasa",
+          "video": true
+        },
+        {
+          "id": "lavasa-lv_0_20260814220229",
+          "image": "/albums/lavasa/new-media/lv_0_20260814220229.jpg",
+          "caption": "Lavasa · lv_0_20260814220229",
+          "location": "Lavasa",
+          "video": false
+        },
+        {
+          "id": "lavasa-lv_0_20260814221352",
+          "image": "/albums/lavasa/new-media/lv_0_20260814221352.mp4",
+          "caption": "Lavasa · lv_0_20260814221352",
+          "location": "Lavasa",
+          "video": true
+        },
+        {
+          "id": "lavasa-lv_0_20260815175128",
+          "image": "/albums/lavasa/new-media/lv_0_20260815175128.mp4",
+          "caption": "Lavasa · lv_0_20260815175128",
+          "location": "Lavasa",
+          "video": true
+        }
+      ],
+      "videos": [
+        "/albums/lavasa/new-media/IMG_0674.mp4",
+        "/albums/lavasa/new-media/IMG_0679.mp4",
+        "/albums/lavasa/new-media/IMG_0996.mp4",
+        "/albums/lavasa/new-media/lv_0_20260814221352.mp4",
+        "/albums/lavasa/new-media/lv_0_20260815175128.mp4"
+      ],
+      "memories": [
+        {
+          "title": "A Peaceful Escape",
+          "description": "Enjoying the scenic beauty, fresh air and peaceful atmosphere of Lavasa."
+        }
+      ]
+    },
+    {
+      "id": "bhimashankar-2026",
+      "serialNo": 4,
+      "slug": "bhimashankar-journey",
+      "title": "Bhimashankar Diaries",
+      "location": "Bhimashankar",
+      "state": "Maharashtra",
+      "country": "India",
+      "region": "Western India",
+      "latitude": 19.0728,
+      "longitude": 73.5354,
+      "mapLabel": "Bhimashankar",
+      "routeOrder": 6,
+      "featured": false,
+      "startDate": "2026-XX-XX",
+      "endDate": "2026-XX-XX",
+      "duration": "1 Day",
+      "highlightImage": "/albums/bhimashankar/0001.png",
+      "coverImage": "/albums/bhimashankar/0001.png",
+      "description": "A spiritual journey to Bhimashankar, one of the twelve Jyotirlingas of Lord Shiva. Surrounded by the beautiful Sahyadri mountains and lush green forests, this trip was a memorable blend of devotion, nature and peaceful moments.",
+      "category": "Spiritual",
+      "tags": [
+        "Bhimashankar",
+        "Jyotirlinga",
+        "Lord Shiva",
+        "Temple",
+        "Sahyadri",
+        "Nature"
+      ],
+      "companions": [
+        "Pandurang",
+        "Rahul",
+        "Friends"
+      ],
+      "distance": "Add distance",
+      "rating": 5,
+      "isFavorite": true,
+      "highlights": [],
+      "gallery": [
+        {
+          "id": "bhimashankar-1",
+          "image": "/albums/bhimashankar/0001.png",
+          "caption": "bhimashankar · Photo 1",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-2",
+          "image": "/albums/bhimashankar/0002.png",
+          "caption": "bhimashankar · Photo 2",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-3",
+          "image": "/albums/bhimashankar/0003.png",
+          "caption": "bhimashankar · Photo 3",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-4",
+          "image": "/albums/bhimashankar/0004.png",
+          "caption": "bhimashankar · Photo 4",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-5",
+          "image": "/albums/bhimashankar/0005.png",
+          "caption": "bhimashankar · Photo 5",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-6",
+          "image": "/albums/bhimashankar/0006.png",
+          "caption": "bhimashankar · Photo 6",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-7",
+          "image": "/albums/bhimashankar/0007.png",
+          "caption": "bhimashankar · Photo 7",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-8",
+          "image": "/albums/bhimashankar/0008.png",
+          "caption": "bhimashankar · Photo 8",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-9",
+          "image": "/albums/bhimashankar/0009.png",
+          "caption": "bhimashankar · Photo 9",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-10",
+          "image": "/albums/bhimashankar/0010.png",
+          "caption": "bhimashankar · Photo 10",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-11",
+          "image": "/albums/bhimashankar/0011.png",
+          "caption": "bhimashankar · Photo 11",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-12",
+          "image": "/albums/bhimashankar/0012.png",
+          "caption": "bhimashankar · Photo 12",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-13",
+          "image": "/albums/bhimashankar/0013.png",
+          "caption": "bhimashankar · Photo 13",
+          "location": "bhimashankar"
+        },
+        {
+          "id": "bhimashankar-14",
+          "image": "/albums/bhimashankar/0014.png",
+          "caption": "bhimashankar · Photo 14",
+          "location": "bhimashankar"
+        }
+      ],
+      "videos": [],
+      "memories": [
+        {
+          "title": "Har Har Mahadev!",
+          "description": "A peaceful and memorable visit to Bhimashankar, seeking the blessings of Lord Shiva and enjoying the beauty of the Sahyadri hills."
+        }
+      ]
+    },
+    {
+      "id": "college-traditional-album",
+      "serialNo": 5,
+      "slug": "college-traditional-album",
+      "title": "college Traditional",
+      "location": "college Traditional",
+      "state": "",
+      "country": "India",
+      "latitude": null,
+      "longitude": null,
+      "category": "Album",
+      "startDate": "",
+      "endDate": "",
+      "description": "Photo album from college Traditional.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "college-traditional-1",
+          "image": "/albums/college-traditional/0001.png",
+          "caption": "college Traditional · Photo 1",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-2",
+          "image": "/albums/college-traditional/0002.png",
+          "caption": "college Traditional · Photo 2",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-3",
+          "image": "/albums/college-traditional/0003.png",
+          "caption": "college Traditional · Photo 3",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-4",
+          "image": "/albums/college-traditional/0004.png",
+          "caption": "college Traditional · Photo 4",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-5",
+          "image": "/albums/college-traditional/0005.png",
+          "caption": "college Traditional · Photo 5",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-6",
+          "image": "/albums/college-traditional/0006.png",
+          "caption": "college Traditional · Photo 6",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-7",
+          "image": "/albums/college-traditional/0007.png",
+          "caption": "college Traditional · Photo 7",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-8",
+          "image": "/albums/college-traditional/0008.png",
+          "caption": "college Traditional · Photo 8",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-9",
+          "image": "/albums/college-traditional/0009.png",
+          "caption": "college Traditional · Photo 9",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-10",
+          "image": "/albums/college-traditional/0010.png",
+          "caption": "college Traditional · Photo 10",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-11",
+          "image": "/albums/college-traditional/0011.png",
+          "caption": "college Traditional · Photo 11",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-12",
+          "image": "/albums/college-traditional/0012.png",
+          "caption": "college Traditional · Photo 12",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-13",
+          "image": "/albums/college-traditional/0013.png",
+          "caption": "college Traditional · Photo 13",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-14",
+          "image": "/albums/college-traditional/0014.png",
+          "caption": "college Traditional · Photo 14",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-15",
+          "image": "/albums/college-traditional/0015.png",
+          "caption": "college Traditional · Photo 15",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-16",
+          "image": "/albums/college-traditional/0016.png",
+          "caption": "college Traditional · Photo 16",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-17",
+          "image": "/albums/college-traditional/0017.png",
+          "caption": "college Traditional · Photo 17",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-18",
+          "image": "/albums/college-traditional/0018.png",
+          "caption": "college Traditional · Photo 18",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-19",
+          "image": "/albums/college-traditional/0019.png",
+          "caption": "college Traditional · Photo 19",
+          "location": "college Traditional"
+        },
+        {
+          "id": "college-traditional-20",
+          "image": "/albums/college-traditional/0020.png",
+          "caption": "college Traditional · Photo 20",
+          "location": "college Traditional"
+        }
+      ],
+      "coverImage": "/albums/college-traditional/0001.png",
+      "highlightImage": "/albums/college-traditional/0001.png"
+    },
+    {
+      "id": "ekvira-album",
+      "serialNo": 6,
+      "slug": "ekvira-album",
+      "title": "Ekvira Devi Diaries",
+      "location": "Ekvira Devi",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 18.7846,
+      "longitude": 73.474,
+      "category": "Album",
+      "startDate": "",
+      "endDate": "",
+      "description": "Ekvira Devi Temple near Karla.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "ekvira-1",
+          "image": "/albums/ekvira/0001.png",
+          "caption": "ekvira · Photo 1",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-2",
+          "image": "/albums/ekvira/0002.png",
+          "caption": "ekvira · Photo 2",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-3",
+          "image": "/albums/ekvira/0003.png",
+          "caption": "ekvira · Photo 3",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-4",
+          "image": "/albums/ekvira/0004.png",
+          "caption": "ekvira · Photo 4",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-5",
+          "image": "/albums/ekvira/0005.png",
+          "caption": "ekvira · Photo 5",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-6",
+          "image": "/albums/ekvira/0006.png",
+          "caption": "ekvira · Photo 6",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-7",
+          "image": "/albums/ekvira/0007.png",
+          "caption": "ekvira · Photo 7",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-8",
+          "image": "/albums/ekvira/0008.png",
+          "caption": "ekvira · Photo 8",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-9",
+          "image": "/albums/ekvira/0009.png",
+          "caption": "ekvira · Photo 9",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-10",
+          "image": "/albums/ekvira/0010.png",
+          "caption": "ekvira · Photo 10",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-11",
+          "image": "/albums/ekvira/0011.png",
+          "caption": "ekvira · Photo 11",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-12",
+          "image": "/albums/ekvira/0012.png",
+          "caption": "ekvira · Photo 12",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-13",
+          "image": "/albums/ekvira/0013.png",
+          "caption": "ekvira · Photo 13",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-14",
+          "image": "/albums/ekvira/0014.png",
+          "caption": "ekvira · Photo 14",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-15",
+          "image": "/albums/ekvira/0015.png",
+          "caption": "ekvira · Photo 15",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-16",
+          "image": "/albums/ekvira/0016.png",
+          "caption": "ekvira · Photo 16",
+          "location": "ekvira"
+        },
+        {
+          "id": "ekvira-17",
+          "image": "/albums/ekvira/0017.png",
+          "caption": "ekvira · Photo 17",
+          "location": "ekvira"
+        }
+      ],
+      "coverImage": "/albums/ekvira/0001.png",
+      "highlightImage": "/albums/ekvira/0001.png"
+    },
+    {
+      "id": "lonavla-album",
+      "serialNo": 7,
+      "slug": "lonavla-album",
+      "title": "Lonavla",
+      "location": "Lonavla",
+      "state": "",
+      "country": "India",
+      "latitude": null,
+      "longitude": null,
+      "category": "Album",
+      "startDate": "",
+      "endDate": "",
+      "description": "Photo album from Lonavla.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "lonavla-1",
+          "image": "/albums/lonavla/0001.png",
+          "caption": "Lonavla · Photo 1",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-2",
+          "image": "/albums/lonavla/0002.png",
+          "caption": "Lonavla · Photo 2",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-3",
+          "image": "/albums/lonavla/0003.png",
+          "caption": "Lonavla · Photo 3",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-4",
+          "image": "/albums/lonavla/0004.png",
+          "caption": "Lonavla · Photo 4",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-5",
+          "image": "/albums/lonavla/0005.png",
+          "caption": "Lonavla · Photo 5",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-6",
+          "image": "/albums/lonavla/0006.png",
+          "caption": "Lonavla · Photo 6",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-7",
+          "image": "/albums/lonavla/0007.png",
+          "caption": "Lonavla · Photo 7",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-8",
+          "image": "/albums/lonavla/0008.png",
+          "caption": "Lonavla · Photo 8",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-9",
+          "image": "/albums/lonavla/0009.png",
+          "caption": "Lonavla · Photo 9",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-10",
+          "image": "/albums/lonavla/0010.png",
+          "caption": "Lonavla · Photo 10",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-11",
+          "image": "/albums/lonavla/0011.png",
+          "caption": "Lonavla · Photo 11",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-12",
+          "image": "/albums/lonavla/0012.png",
+          "caption": "Lonavla · Photo 12",
+          "location": "Lonavla"
+        },
+        {
+          "id": "lonavla-13",
+          "image": "/albums/lonavla/0013.png",
+          "caption": "Lonavla · Photo 13",
+          "location": "Lonavla"
+        }
+      ],
+      "coverImage": "/albums/lonavla/0001.png",
+      "highlightImage": "/albums/lonavla/0001.png"
+    },
+    {
+      "id": "lrva-album",
+      "serialNo": 8,
+      "slug": "lrva-album",
+      "title": "LRVA · Lalbaugcha Raja",
+      "location": "Lalbaugcha Raja, Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 18.9906,
+      "longitude": 72.8367,
+      "category": "Festival",
+      "startDate": "",
+      "endDate": "",
+      "description": "LRVA photo memories from Lalbaugcha Raja in Mumbai.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "lrva-1",
+          "image": "/albums/lrva/0001.png",
+          "caption": "LRVA · Photo 1",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-2",
+          "image": "/albums/lrva/0002.png",
+          "caption": "LRVA · Photo 2",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-3",
+          "image": "/albums/lrva/0003.png",
+          "caption": "LRVA · Photo 3",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-4",
+          "image": "/albums/lrva/0004.png",
+          "caption": "LRVA · Photo 4",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-5",
+          "image": "/albums/lrva/0005.png",
+          "caption": "LRVA · Photo 5",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-6",
+          "image": "/albums/lrva/0006.png",
+          "caption": "LRVA · Photo 6",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-7",
+          "image": "/albums/lrva/0007.png",
+          "caption": "LRVA · Photo 7",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-8",
+          "image": "/albums/lrva/0008.png",
+          "caption": "LRVA · Photo 8",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-9",
+          "image": "/albums/lrva/0009.png",
+          "caption": "LRVA · Photo 9",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-10",
+          "image": "/albums/lrva/0010.png",
+          "caption": "LRVA · Photo 10",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-11",
+          "image": "/albums/lrva/0011.png",
+          "caption": "LRVA · Photo 11",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-12",
+          "image": "/albums/lrva/0012.png",
+          "caption": "LRVA · Photo 12",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-13",
+          "image": "/albums/lrva/0013.png",
+          "caption": "LRVA · Photo 13",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-14",
+          "image": "/albums/lrva/0014.png",
+          "caption": "LRVA · Photo 14",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-15",
+          "image": "/albums/lrva/0015.png",
+          "caption": "LRVA · Photo 15",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-16",
+          "image": "/albums/lrva/0016.png",
+          "caption": "LRVA · Photo 16",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-17",
+          "image": "/albums/lrva/0017.png",
+          "caption": "LRVA · Photo 17",
+          "location": "Lalbaugcha Raja, Mumbai"
+        },
+        {
+          "id": "lrva-18",
+          "image": "/albums/lrva/0018.png",
+          "caption": "LRVA · Photo 18",
+          "location": "Lalbaugcha Raja, Mumbai"
+        }
+      ],
+      "coverImage": "/albums/lrva/0001.png",
+      "highlightImage": "/albums/lrva/0001.png"
+    },
+    {
+      "id": "narayanpur-album",
+      "serialNo": 9,
+      "slug": "narayanpur-album",
+      "title": "Narayanpur Diaries",
+      "location": "Narayanpur",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 18.3015,
+      "longitude": 73.9748,
+      "category": "Album",
+      "startDate": "",
+      "endDate": "",
+      "description": "Narayanpur village, Pune district.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "narayanpur-1",
+          "image": "/albums/narayanpur/0001.png",
+          "caption": "narayanpur · Photo 1",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-2",
+          "image": "/albums/narayanpur/0002.png",
+          "caption": "narayanpur · Photo 2",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-3",
+          "image": "/albums/narayanpur/0003.png",
+          "caption": "narayanpur · Photo 3",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-4",
+          "image": "/albums/narayanpur/0004.png",
+          "caption": "narayanpur · Photo 4",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-5",
+          "image": "/albums/narayanpur/0005.png",
+          "caption": "narayanpur · Photo 5",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-6",
+          "image": "/albums/narayanpur/0006.png",
+          "caption": "narayanpur · Photo 6",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-7",
+          "image": "/albums/narayanpur/0007.png",
+          "caption": "narayanpur · Photo 7",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-8",
+          "image": "/albums/narayanpur/0008.png",
+          "caption": "narayanpur · Photo 8",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-9",
+          "image": "/albums/narayanpur/0009.png",
+          "caption": "narayanpur · Photo 9",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-10",
+          "image": "/albums/narayanpur/0010.png",
+          "caption": "narayanpur · Photo 10",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-11",
+          "image": "/albums/narayanpur/0011.png",
+          "caption": "narayanpur · Photo 11",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-12",
+          "image": "/albums/narayanpur/0012.png",
+          "caption": "narayanpur · Photo 12",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-13",
+          "image": "/albums/narayanpur/0013.png",
+          "caption": "narayanpur · Photo 13",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-14",
+          "image": "/albums/narayanpur/0014.png",
+          "caption": "narayanpur · Photo 14",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-15",
+          "image": "/albums/narayanpur/0015.png",
+          "caption": "narayanpur · Photo 15",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-16",
+          "image": "/albums/narayanpur/0016.png",
+          "caption": "narayanpur · Photo 16",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-17",
+          "image": "/albums/narayanpur/0017.png",
+          "caption": "narayanpur · Photo 17",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-18",
+          "image": "/albums/narayanpur/0018.png",
+          "caption": "narayanpur · Photo 18",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-19",
+          "image": "/albums/narayanpur/0019.png",
+          "caption": "narayanpur · Photo 19",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-20",
+          "image": "/albums/narayanpur/0020.png",
+          "caption": "narayanpur · Photo 20",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-21",
+          "image": "/albums/narayanpur/0021.png",
+          "caption": "narayanpur · Photo 21",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-22",
+          "image": "/albums/narayanpur/0022.png",
+          "caption": "narayanpur · Photo 22",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-23",
+          "image": "/albums/narayanpur/0023.png",
+          "caption": "narayanpur · Photo 23",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-24",
+          "image": "/albums/narayanpur/0024.png",
+          "caption": "narayanpur · Photo 24",
+          "location": "narayanpur"
+        },
+        {
+          "id": "narayanpur-25",
+          "image": "/albums/narayanpur/0025.png",
+          "caption": "narayanpur · Photo 25",
+          "location": "narayanpur"
+        }
+      ],
+      "coverImage": "/albums/narayanpur/0001.png",
+      "highlightImage": "/albums/narayanpur/0001.png"
+    },
+    {
+      "id": "parvati-hill-album",
+      "serialNo": 10,
+      "slug": "parvati-hill-album",
+      "title": "Parvati Hill Diaries",
+      "location": "Parvati Hill",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 18.49722,
+      "longitude": 73.84667,
+      "category": "Album",
+      "startDate": "",
+      "endDate": "",
+      "description": "Parvati Hill, Pune.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "parvati-hill-1",
+          "image": "/albums/parvati-hill/0001.png",
+          "caption": "parvati hill · Photo 1",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-2",
+          "image": "/albums/parvati-hill/0002.png",
+          "caption": "parvati hill · Photo 2",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-3",
+          "image": "/albums/parvati-hill/0003.png",
+          "caption": "parvati hill · Photo 3",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-4",
+          "image": "/albums/parvati-hill/0004.png",
+          "caption": "parvati hill · Photo 4",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-5",
+          "image": "/albums/parvati-hill/0005.png",
+          "caption": "parvati hill · Photo 5",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-6",
+          "image": "/albums/parvati-hill/0006.png",
+          "caption": "parvati hill · Photo 6",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-7",
+          "image": "/albums/parvati-hill/0007.png",
+          "caption": "parvati hill · Photo 7",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-8",
+          "image": "/albums/parvati-hill/0008.png",
+          "caption": "parvati hill · Photo 8",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-9",
+          "image": "/albums/parvati-hill/0009.png",
+          "caption": "parvati hill · Photo 9",
+          "location": "parvati hill"
+        },
+        {
+          "id": "parvati-hill-10",
+          "image": "/albums/parvati-hill/0010.png",
+          "caption": "parvati hill · Photo 10",
+          "location": "parvati hill"
+        }
+      ],
+      "coverImage": "/albums/parvati-hill/0001.png",
+      "highlightImage": "/albums/parvati-hill/0001.png"
+    },
+    {
+      "id": "pune-ganpati-album",
+      "serialNo": 11,
+      "slug": "pune-ganpati-album",
+      "title": "Pune Ganpati Diaries",
+      "location": "Pune Ganpati",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 18.51903,
+      "longitude": 73.85724,
+      "category": "Album",
+      "startDate": "",
+      "endDate": "",
+      "description": "Approximate pin at Kasba Ganpati, Pune.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "pune-ganpati-1",
+          "image": "/albums/pune-ganpati/0001.png",
+          "caption": "pune ganpati · Photo 1",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-2",
+          "image": "/albums/pune-ganpati/0002.png",
+          "caption": "pune ganpati · Photo 2",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-3",
+          "image": "/albums/pune-ganpati/0003.png",
+          "caption": "pune ganpati · Photo 3",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-4",
+          "image": "/albums/pune-ganpati/0004.png",
+          "caption": "pune ganpati · Photo 4",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-5",
+          "image": "/albums/pune-ganpati/0005.png",
+          "caption": "pune ganpati · Photo 5",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-6",
+          "image": "/albums/pune-ganpati/0006.png",
+          "caption": "pune ganpati · Photo 6",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-7",
+          "image": "/albums/pune-ganpati/0007.png",
+          "caption": "pune ganpati · Photo 7",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-8",
+          "image": "/albums/pune-ganpati/0008.png",
+          "caption": "pune ganpati · Photo 8",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-9",
+          "image": "/albums/pune-ganpati/0009.png",
+          "caption": "pune ganpati · Photo 9",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-10",
+          "image": "/albums/pune-ganpati/0010.png",
+          "caption": "pune ganpati · Photo 10",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-11",
+          "image": "/albums/pune-ganpati/0011.png",
+          "caption": "pune ganpati · Photo 11",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-12",
+          "image": "/albums/pune-ganpati/0012.png",
+          "caption": "pune ganpati · Photo 12",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-13",
+          "image": "/albums/pune-ganpati/0013.png",
+          "caption": "pune ganpati · Photo 13",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-14",
+          "image": "/albums/pune-ganpati/0014.png",
+          "caption": "pune ganpati · Photo 14",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-15",
+          "image": "/albums/pune-ganpati/0015.png",
+          "caption": "pune ganpati · Photo 15",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-16",
+          "image": "/albums/pune-ganpati/0016.png",
+          "caption": "pune ganpati · Photo 16",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-17",
+          "image": "/albums/pune-ganpati/0017.png",
+          "caption": "pune ganpati · Photo 17",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-18",
+          "image": "/albums/pune-ganpati/0018.png",
+          "caption": "pune ganpati · Photo 18",
+          "location": "pune ganpati"
+        },
+        {
+          "id": "pune-ganpati-19",
+          "image": "/albums/pune-ganpati/0019.png",
+          "caption": "pune ganpati · Photo 19",
+          "location": "pune ganpati"
+        }
+      ],
+      "coverImage": "/albums/pune-ganpati/0001.png",
+      "highlightImage": "/albums/pune-ganpati/0001.png"
+    },
+    {
+      "id": "rajgad-album",
+      "serialNo": 12,
+      "slug": "rajgad-album",
+      "title": "Rajgad Diaries",
+      "location": "Rajgad",
+      "state": "Maharashtra",
+      "country": "India",
+      "latitude": 18.24599,
+      "longitude": 73.68219,
+      "category": "Album",
+      "startDate": "",
+      "endDate": "",
+      "description": "Rajgad Fort, Pune district.",
+      "tags": [],
+      "companions": [],
+      "highlights": [],
+      "memories": [],
+      "videos": [],
+      "rating": 0,
+      "gallery": [
+        {
+          "id": "rajgad-1",
+          "image": "/albums/rajgad/0001.png",
+          "caption": "Rajgad · Photo 1",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-2",
+          "image": "/albums/rajgad/0002.png",
+          "caption": "Rajgad · Photo 2",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-3",
+          "image": "/albums/rajgad/0003.png",
+          "caption": "Rajgad · Photo 3",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-4",
+          "image": "/albums/rajgad/0004.png",
+          "caption": "Rajgad · Photo 4",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-5",
+          "image": "/albums/rajgad/0005.png",
+          "caption": "Rajgad · Photo 5",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-6",
+          "image": "/albums/rajgad/0006.png",
+          "caption": "Rajgad · Photo 6",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-7",
+          "image": "/albums/rajgad/0007.png",
+          "caption": "Rajgad · Photo 7",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-8",
+          "image": "/albums/rajgad/0008.png",
+          "caption": "Rajgad · Photo 8",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-9",
+          "image": "/albums/rajgad/0009.png",
+          "caption": "Rajgad · Photo 9",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-10",
+          "image": "/albums/rajgad/0010.png",
+          "caption": "Rajgad · Photo 10",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-11",
+          "image": "/albums/rajgad/0011.png",
+          "caption": "Rajgad · Photo 11",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-12",
+          "image": "/albums/rajgad/0012.png",
+          "caption": "Rajgad · Photo 12",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-13",
+          "image": "/albums/rajgad/0013.png",
+          "caption": "Rajgad · Photo 13",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-14",
+          "image": "/albums/rajgad/0014.png",
+          "caption": "Rajgad · Photo 14",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-15",
+          "image": "/albums/rajgad/0015.png",
+          "caption": "Rajgad · Photo 15",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-16",
+          "image": "/albums/rajgad/0016.png",
+          "caption": "Rajgad · Photo 16",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-17",
+          "image": "/albums/rajgad/0017.png",
+          "caption": "Rajgad · Photo 17",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-18",
+          "image": "/albums/rajgad/0018.png",
+          "caption": "Rajgad · Photo 18",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-19",
+          "image": "/albums/rajgad/0019.png",
+          "caption": "Rajgad · Photo 19",
+          "location": "Rajgad"
+        },
+        {
+          "id": "rajgad-20",
+          "image": "/albums/rajgad/0020.png",
+          "caption": "Rajgad · Photo 20",
+          "location": "Rajgad"
+        }
+      ],
+      "coverImage": "/albums/rajgad/0001.png",
+      "highlightImage": "/albums/rajgad/0001.png"
+    }
+  ]
+}
